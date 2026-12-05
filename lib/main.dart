@@ -18,7 +18,7 @@ class _MeuAppState extends State<MeuApp> {
   @override
   Widget build(BuildContext context) {
   
-    final cores = ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 243, 33, 163));
+    final cores = ColorScheme.fromSeed(seedColor: Colors.blue);
 
     final estiloTitulo = TextStyle(
       fontSize: 22,
